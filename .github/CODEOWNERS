@@ -1,0 +1,4 @@
+# ADR-010 (douglasbenhurh/personal-infra): o dono é o code owner de todo o repositório,
+# inclusive deste arquivo. O ruleset da main exige a aprovação de code owner; a aprovação da
+# conta de máquina dos agentes (douglasbenhurh-agent) não conta.
+* @douglasbenhurh
